@@ -8,10 +8,12 @@
     "install:all": "npm --prefix server install && npm install",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+     "deploy": "hardhat run scripts/deploy.js"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.1",
+    "@openzeppelin/contracts": "^5.4.0",
     "@radix-ui/react-accordion": "1.2.2",
     "@radix-ui/react-alert-dialog": "1.1.4",
     "@radix-ui/react-aspect-ratio": "1.1.1",
@@ -45,7 +47,7 @@
     "cmdk": "1.0.4",
     "date-fns": "2.29.3",
     "embla-carousel-react": "8.5.1",
-    "ethers": "latest",
+    "ethers": "^6.15.0",
     "input-otp": "1.4.1",
     "lucide-react": "^0.454.0",
     "next": "15.2.4",
@@ -70,5 +72,21 @@
     "postcss": "^8",
     "tailwindcss": "^3.4.17",
     "typescript": "^5.8.3"
-  }
+  },
+  "description": "ETHVault is a decentralized platform for Ethereum staking, governance, and participation in the Ethereum ecosystem. It allows users to stake ETH, earn rewards, and vote on proposals that shape the future of the protocol.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://bitbucket.org/ethvault-tech-team/ethvault.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://bitbucket.org/ethvault-tech-team/ethvault/issues"
+  },
+  "homepage": "https://bitbucket.org/ethvault-tech-team/ethvault#readme"
 }
